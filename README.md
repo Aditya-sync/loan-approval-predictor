@@ -23,7 +23,6 @@ Predicts whether a loan will be approved using a Logistic Regression pipeline. I
 | Accuracy | 0.8229              | 0.7708        |
 | F1 Score | 0.8889              | 0.8429        |
 
-> Fill in your actual numbers after running the notebook.
 
 ## How to run
 
